@@ -1,0 +1,23 @@
+[package]
+name = "rust-converter-app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+tectonic = "0.15"
+pdfium-render = "0.9"
+
+[package.metadata.vcpkg]
+dependencies = ["fontconfig", "freetype", "harfbuzz", "icu", "openssl"]
+git = "https://github.com/microsoft/vcpkg"
+rev = "2024.11.16"
+
+[package.metadata.vcpkg.target]
+x86_64-pc-windows-msvc = { triplet = "x64-windows-static-md" }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
