@@ -1,1 +1,20 @@
+# Build output
 /target
+/dist
+/installer
+
+# Runtime binaries and archives
+*.exe
+*.dll
+*.tar
+*.tgz
+*.zip
+
+# OS junk
+.DS_Store
+
+# LaTeX scratch files
+*.tex
+*.pdf
+*.log
+*.aux
